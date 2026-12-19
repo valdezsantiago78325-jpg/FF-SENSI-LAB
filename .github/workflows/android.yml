@@ -1,4 +1,3 @@
-
 name: Construir FF SENSI LAB APK
 
 on:
@@ -24,6 +23,9 @@ jobs:
         uses: subosito/flutter-action@v2
         with:
           channel: stable
+
+      - name: Generar proyecto Android
+        run: flutter create --platforms=android --project-name ff_sensi_lab .
 
       - name: Preparar dependencias
         run: flutter pub get
